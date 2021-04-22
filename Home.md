@@ -9,7 +9,7 @@ The firmware for the ATmega4809 was developed with Microchip's Studio IDE. That 
 
 Some other features were added :
 - The ATmega4809's internal clock oscillator can run up to 20MHz, and generate a 10MHz clock for the Z80 CPU.
-  So it will run 25% faster than the Z80 on the MBC2.
+  So it will run 25% faster than the MBC2.
 - An analogue input was added. It can be used for an external 0 - 5 Volt signal, or an onboard potentiometer.
 - IOS functions were added to enable communication with any external I2C peripheral.
 - An on board beeper. Sounding `<BELL>` characters, or by command.
@@ -20,6 +20,6 @@ and deleted :
 - The LEDs signalling the IOS activity were left out.
 - The MCP23017 was replaced with a PCF8574, having only 8 GPIO pins.
   It is however possible to attach an external MCP23017 board to the main board replacing the PCF8574,
-  or add additional PCF8574 ICs for up to 64 remote GPIO lines.
+  or add additional PCF8574 ICs for more remote GPIO lines.
 
 
